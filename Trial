@@ -1,0 +1,18 @@
+hello.py
+print("Hello, GitHub!")
+print("This is my first Python code.")
+print("Welcome to SPARC Training.")
+
+name = "Jude"
+course = "Python 101"
+
+print("My name is", name)
+print("I am learning", course)
+
+a = 10
+b = 5
+
+print("Addition:", a + b)
+print("Subtraction:", a - b)
+print("Multiplication:", a * b)
+print("Division:", a / b)
